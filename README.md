@@ -1,4 +1,4 @@
-# Internships jobs
+# Internships
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [US H-1B jobs](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech)
 
